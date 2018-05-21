@@ -1,6 +1,26 @@
 Welcome to the X-Serv-Practica-Museos wiki!
 
 Primer día:
-- Models.py: v1 {museo, content_Usuario, configuracion, comentario}
+- Models.py: {museo, content_Usuario, configuracion, comentario}
+Problemas con el campo de la fecha y la hora al entrar como superusuario, solucionado al ponerlo con el flag de que salte la fecha y hora del comentario automáticamente.
+
+Segundo día(lo cual corresponde a varios días):
+- xmlParser: incluido en views.py, difícil con el de clase por ello no usado. La obtención de cada parámetro ha costado en tanto que solo era capaz de imprimirte el primero al no tener en cuenta el error de que un museo no tenga justo ese atributo o alguno de los múltiples dados no sea recogido y se haya saltado al siguiente.
+
+Tercer día:
+- Inicio con las urls: primera decisión sobre la distinción de la página principal de la página de carga de los museos o no. Al final las he diferenciado.
+- La página principal con todos sus museos o los más comentados con un máximo de 5.
+- El correspondiente filtro de la página que en este caso es por accesibilidad.
+- Además, he sacado más campos en el parser necesarios para alguna página como dirección, barrio y teléfono.
+
+Cuarto día:
+- Página de /museos con todos sus museos y su dirección lo que es para mí el campo, "NOMBRE-VIA".
+- Página de /museos/id con cada museo y toda su información parseada, además de sus comentarios. Dificultad a la hora de sacar los comentarios de ese museo hasta ver bien como filtrar ese campo y como saber cuando no había para poder escribir una frase para ese caso.
+- Inicio filtrado por distritos.
+
+Quinto día:
+- Filtrado por distritos.
+- Página /about con la info del funcionamiento que está en revisión al seguir incluyendo urls más adelante.
+- Inicio con las páginas de los usuarios. 
 
 
