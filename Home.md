@@ -23,4 +23,5 @@ Quinto día:
 - Página /about con la info del funcionamiento que está en revisión al seguir incluyendo urls más adelante.
 - Inicio con las páginas de los usuarios. 
 
-
+Sexto día:
+- Usuario: modificación de museos/id, añado botón para seleccionar/deseleccionar el museo por un usuario. Lo trato como parejas de usuario y museo tanto para guardar como para borrar en la base de datos.
