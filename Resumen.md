@@ -25,3 +25,10 @@ Quinto día:
 
 Sexto día:
 - Usuario: modificación de museos/id, añado botón para seleccionar/deseleccionar el museo por un usuario. Lo trato como parejas de usuario y museo tanto para guardar como para borrar en la base de datos.
+- Modificación de models.py para que se guarde la fecha en la que es seleccionado cada museo.
+- Estructura de /usuario/xml(revisión al incluir templates).
+
+Séptimo día:
+- Guardamos los comentarios de un usuario en un museo.
+- Contemplamos el caso de interfaz privada de cambio del css o título.
+- Comienzo plantilla base.
