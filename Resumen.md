@@ -39,4 +39,10 @@ Octavo día:
 Noveno día:
 - Trabajo con la plantilla base y el css.
 - Error tras haber cambiado el models.py puesto que usuario no aparecía como ForeignKey(User).
-- Consideraciones respecto a mayo: página principal y /usuario/xml, cambiadas.
+- Consideraciones respecto a mayo: página principal y /usuario/xml, cambiadas. 
+- En la página principal ahora recojo 3 situaciones:
+  1. Los más seleccionados (máx. 5)
+  2. Los más comentados si no hay ninguno seleccionado (máx 5)
+  3. Mensaje explicando que no hay ninguno comentado ni seleccionado.
+- Decido hacer un template general en el cual luego incluya los campos de cada página particular, tanto para xml como para json. 
+  (Idea vista en Internet)
