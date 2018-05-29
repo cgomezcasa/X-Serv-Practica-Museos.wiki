@@ -32,3 +32,11 @@ Séptimo día:
 - Guardamos los comentarios de un usuario en un museo.
 - Contemplamos el caso de interfaz privada de cambio del css o título.
 - Comienzo plantilla base.
+
+Octavo día:
+- Problemas con el paso a templates.
+
+Noveno día:
+- Trabajo con la plantilla base y el css.
+- Error tras haber cambiado el models.py puesto que usuario no aparecía como ForeignKey(User).
+- Consideraciones respecto a mayo: página principal y /usuario/xml, cambiadas.
