@@ -46,3 +46,8 @@ Noveno día:
   3. Mensaje explicando que no hay ninguno comentado ni seleccionado.
 - Decido hacer un template general en el cual luego incluya los campos de cada página particular, tanto para xml como para json. 
   (Idea vista en Internet)
+
+Décimo día: 
+- En User modifico:
+  1. Título teniendo en cuenta los diferentes casos de usuario que podemos tener (problemas para sacar el título).
+  2. Número de páginas como botones que nos muestran los 5 museos que corresponden a esa página (problema al haberlo intentado como enlace y no como botón).
