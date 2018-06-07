@@ -51,3 +51,14 @@ Décimo día:
 - En User modifico:
   1. Título teniendo en cuenta los diferentes casos de usuario que podemos tener (problemas para sacar el título).
   2. Número de páginas como botones que nos muestran los 5 museos que corresponden a esa página (problema al haberlo intentado como enlace y no como botón).
+
+Undécimo día:
+- HTML correspondientes a museos, página principal, user, xml, museos_id...
+- Problemas con la plantilla y la hoja de estilos a la hora de organizar la información.
+
+Pendiente para la entrega:
+- Arreglar los botones de los números de las páginas en la página de usuario.
+- Falta cambio de fuente, tamaño, color de fondo de cada página de cada usuario...
+- Login en la plantilla corresponderlo con views.py.
+- Y más partes opcionales como registro de usuarios y xml y json para todas las páginas, favicon.
+- Fin del about e incluir "Ayuda" con instrucciones.
