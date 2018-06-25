@@ -57,6 +57,7 @@ Undécimo día:
 - Problemas con la plantilla y la hoja de estilos a la hora de organizar la información.
 
 Pendiente para la entrega:
+- Json para la página del usuario.
 - Arreglar los botones de los números de las páginas en la página de usuario.
 - Falta cambio de fuente, tamaño, color de fondo de cada página de cada usuario...
 - Login en la plantilla corresponderlo con views.py.
