@@ -56,10 +56,12 @@ Undécimo día:
 - HTML correspondientes a museos, página principal, user, xml, museos_id...
 - Problemas con la plantilla y la hoja de estilos a la hora de organizar la información.
 
+Duodécimo día:
+- Botones con su correspondiente número de página.
+
 Pendiente para la entrega:
 - Json para la página del usuario.
-- Arreglar los botones de los números de las páginas en la página de usuario.
 - Falta cambio de fuente, tamaño, color de fondo de cada página de cada usuario...
 - Login en la plantilla corresponderlo con views.py.
 - Y más partes opcionales como registro de usuarios y xml y json para todas las páginas, favicon.
-- Fin del about e incluir "Ayuda" con instrucciones.
+- Fin del about.
