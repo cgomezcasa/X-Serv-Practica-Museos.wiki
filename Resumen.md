@@ -60,7 +60,7 @@ Duodécimo día:
 - Botones con su correspondiente número de página.
 - Json para la página del usuario.
 - Xml para la página del usuario.
-- CSS dinámico.
+- CSS dinámico: problemas con la localización de la carpeta de las imágenes.
 
 
 Pendiente para la entrega:
