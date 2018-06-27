@@ -58,10 +58,14 @@ Undécimo día:
 
 Duodécimo día:
 - Botones con su correspondiente número de página.
+- Json para la página del usuario.
+- Xml para la página del usuario.
+- CSS dinámico.
+
 
 Pendiente para la entrega:
-- Json para la página del usuario.
-- Falta cambio de fuente, tamaño, color de fondo de cada página de cada usuario...
-- Login en la plantilla corresponderlo con views.py.
-- Y más partes opcionales como registro de usuarios y xml y json para todas las páginas, favicon.
-- Fin del about.
+- Formulario css.
+- Login problemas con los botones en ciertas páginas.
+- Partes opcionales: registro de usuarios, xml y json para página principal, favicon, puntuación.
+- Páginas html: about y error.
+- Ver vídeos para la grabación.
