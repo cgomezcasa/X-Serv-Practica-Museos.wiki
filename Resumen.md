@@ -58,14 +58,15 @@ Undécimo día:
 
 Duodécimo día:
 - Botones con su correspondiente número de página.
-- Json para la página del usuario.
-- Xml para la página del usuario.
+- Json para la página del usuario. (Idea stackoverflow)
+- Xml para la página del usuario. (Idea stackoverflow)
 - CSS dinámico: problemas con la localización de la carpeta de las imágenes.
 
+Decimotercer día:
+- Formulario css.
+- Páginas html: about y error.
+- Ver vídeos de otros compañeros para coger ideas de todo lo que hay que decir.
 
 Pendiente para la entrega:
-- Formulario css.
 - Login problemas con los botones en ciertas páginas.
 - Partes opcionales: registro de usuarios, xml y json para página principal, favicon, puntuación.
-- Páginas html: about y error.
-- Ver vídeos para la grabación.
