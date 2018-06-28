@@ -65,8 +65,8 @@ Duodécimo día:
 Decimotercer día:
 - Formulario css.
 - Páginas html: about y error.
-- Ver vídeos de otros compañeros para coger ideas de todo lo que hay que decir.
+- Favicon.
 
-Pendiente para la entrega:
-- Login problemas con los botones en ciertas páginas.
-- Partes opcionales: registro de usuarios, xml y json para página principal, favicon, puntuación.
+Decimocuarto día:
+- Vídeos de otros compañeros para organizar todo lo que decir en 3'.
+
