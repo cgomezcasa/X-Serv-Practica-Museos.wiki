@@ -57,7 +57,7 @@ Undécimo día:
 - Problemas con la plantilla y la hoja de estilos a la hora de organizar la información.
 
 Duodécimo día:
-- Botones con su correspondiente número de página.
+- Botones con su correspondiente número de página: problemas para que apareciera el número correspondiente.
 - Json para la página del usuario. (Idea stackoverflow)
 - Xml para la página del usuario. (Idea stackoverflow)
 - CSS dinámico: problemas con la localización de la carpeta de las imágenes.
@@ -69,4 +69,8 @@ Decimotercer día:
 
 Decimocuarto día:
 - Vídeos de otros compañeros para organizar todo lo que decir en 3'.
+- Registro de usuarios.
+- Readme.
+- Vídeos: problema para cuadrar los minutos(obligatoria).
+- El principal problema la organización del contenido en la plantilla.
 
